@@ -1,0 +1,93 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 150px;
+    background-color: #1E3E62;
+}
+
+.gamebox{
+    background-color: #FF6500;
+    border-radius: 10px;
+    height: 600px;
+    width: 500px;
+    box-shadow: 15px 15px 10px black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dice-container{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+h1{
+    font-size: 50px;
+    padding: 20px;
+    text-align: center;
+}
+
+h2{
+    text-align: center;
+}
+
+.score-box{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.score{
+    height: 200px;
+    width: 200px;
+    background-color: #6439FF;
+    border-radius: 30px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 50px;
+}
+
+.score-box-container h3{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 20px;
+}    
+
+.active{
+    box-shadow: 10px 10px 15px black;
+}
+
+.btn{
+    display:block;
+    margin: 20px;
+    padding: 5px;
+    width: 200px;
+    margin-left: 135px;
+    font-size: 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: #003285;
+    color: red;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.btn:hover{
+    background-color:rgb(19, 130, 221);
+    color: white;
+}
+.restart-btn{
+     display: none;
+
+}

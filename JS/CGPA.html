@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CGPA converter</title>
+    <link rel="stylesheet" href="CGPA.css">
+    <script src="CGPA.js"></script>
+</head>
+<body style="background: url(cgpa_indigo.jpg) no-repeat  fixed; background-size: cover; background-position: center;" ;">
+    <div class="heading">
+    <h1>CGPA CONVERTER</h1>
+    <h2>CALCULATE YOUR CGPA </h2>
+    </div>
+    <div class="courses" id="types">
+        <div class="credit">
+            <div>
+                <h3 class="credit-pt" id="credit-points">CREDIT POINTS</h3>
+            </div>
+            <div>
+                <h4 class="credit-hr" id="credit-hours">CREDIT HOURS</h4>
+            </div>
+        </div>
+        <div class="subjects">
+        <div class="subject-1" id="sub1">
+            <p1  class="white">SUBJECT 1</p1>
+            <input class="input1" type="text" id="gp1" placeholder="Grade Points">
+            <input class="input2" type="text" id="ch1" placeholder="Credit Hours">
+        </div>
+        <div class="subject-2" id="sub2">
+            <p2 class="white">SUBJECT 2</p2>
+            <input class="input1" type="text" id="gp2" placeholder="Grade Points">
+            <input class="input2" type="text" id="ch2" placeholder="Credit Hours">
+        </div>
+        <div class="subject-3" id="sub3">
+            <p3 class="white">SUBJECT 3</p3>
+            <input class="input1" type="text" id="gp3" placeholder="Grade Points">
+            <input class="input2" type="text" id="ch3" placeholder="Credit Hours">
+        </div>
+        <div class="subject-4" id="sub4">
+            <p4  class="white">SUBJECT 4</p4>
+            <input class="input1" type="text" id="gp4" placeholder="Grade Points">
+            <input class="input2" type="text" id="ch4" placeholder="Credit Hours">
+        </div>
+        <div class="subject-5" id="sub5">
+            <p5  class="white">SUBJECT 5</p5>
+            <input class="input1" type="text" id="gp5" placeholder="Grade Points">
+            <input class="input2" type="text" id="ch5" placeholder="Credit Hours">
+        </div>
+        <div class="subject-6" id="sub6">
+            <p6  class="white">SUBJECT 6</p6>
+            <input class="input1" type="text" id="gp6" placeholder="Grade Points">
+            <input class="input2" type="text" id="ch6" placeholder="Credit Hours">
+        </div>
+    </div>
+</div>  
+<div class="total">      
+    <div class="calci-btn">
+        <button class="btn2" onclick="calculateCGPA()">CALCULATE CGPA</button>
+    </div>
+    <div>
+        <p class="output">YOUR CGPA:<span id="cgpa-output"></span>  </p>
+    </div>
+
+</div>
+</body>
+</html> 
